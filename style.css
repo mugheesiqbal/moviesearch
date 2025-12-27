@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial Narrow Bold";
+}
+body {
+  background-color: #e2e8dd;
+}
+nav {
+  background-color: #b7d1da;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px;
+}
+.search-container input,
+button {
+  padding: 5px 10px;
+  border: none;
+  font-size: 18px;
+}
+.search-container button {
+  background-color: darkgoldenrod;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.search-container button:hover {
+  background-color: rgb(231, 170, 14);
+}
+.search-container input {
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-block: 38px;
+}
+main section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+.movie-container {
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  box-shadow: 0px 0px 10px grey;
+  width: 80%;
+  border-radius: 4px;
+}
+.movie-poster img {
+  height: 450px;
+  margin-right: 4px;
+  border-radius: 5px 0 0 5px;
+}
+.movie-info {
+  padding-inline: 20px;
+}
+.movie-info h2 {
+  text-align: center;
+  font-size: 32px;
+  margin: 20px 0 12px 0;
+}
+.movie-info h2 + p {
+  text-align: center;
+  overflow: visible;
+}
+.movie-info .movie-genere {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-block: 5px;
+  overflow-x: auto;
+}
+.movie-info .movie-genere p {
+  background-color: #e2e8dd;
+  padding: 5px 10px;
+  margin-inline: 5px;
+  border: 2px solid rgb(160, 160, 160);
+  font-weight: 600;
+}
+.movie-info p {
+  margin-block: 16px;
+  font-size: 18px;
+  line-height: 24px;
+}
+.movie-container .noBackground {
+  background-color: none;
+  box-shadow: none;
+  align-items: center;
+}
+footer {
+  text-align: center;
+  background-color: #b7d1da;
+  padding-block: 18px;
+  margin-top: 40px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Loading Spinner */
+.loader {
+  border: 6px solid #e2e8dd;
+  border-top: 6px solid darkgoldenrod;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin: 50px auto;
+}
+
+@media screen and (max-width: 950px) {
+  .movie-container {
+    flex-direction: column;
+  }
+  .movie-poster img {
+    width: 100%;
+    height: fit-content;
+    margin-right: 0;
+  }
+  .movie-info {
+    padding-inline: 30px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .search-container {
+    margin-top: 20px;
+  }
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
